@@ -23,3 +23,7 @@
 В пакете utils размещены дополнительные классы для проверки интернет соединения, работы с иконками и конвертация величин.
 
 Дизайн приложения реализован в стиле Google Material Design.
+
+***
+
+Google Play: https://play.google.com/store/apps/details?id=com.github.handioq.weatherapp
